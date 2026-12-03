@@ -1,0 +1,8 @@
+[
+  {
+    "type": "vehicle_part",
+    "id": "folding_seat",
+    "copy-from": "folding_seat",
+    "location": "on_frame"
+  }
+]
