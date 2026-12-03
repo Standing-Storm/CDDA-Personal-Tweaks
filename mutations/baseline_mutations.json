@@ -41,7 +41,8 @@
               ]
             }
           },
-          { "value": "SPEED", "add": { "math": [ "clamp( ( (u_val('dexterity') - 10) / 2 ), 0,10)" ] } }
+          { "value": "SPEED", "add": { "math": [ "clamp( ( (u_val('dexterity') - 10) / 2 ), 0,10)" ] } },
+          { "value": "SWEAT_MULTIPLIER", "multiply": -0.33 }
         ]
       },
       {
