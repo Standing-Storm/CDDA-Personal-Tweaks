@@ -8,7 +8,7 @@
     "effect": [
       {
         "math": [
-          "_target_value = (400000 + ( (vampire_total_tier_one_traits() * 7500) + (vampire_total_tier_two_traits() * 15000) + (vampire_total_tier_three_traits() * 30000) ) )"
+          "_target_value = (500000 + ( (vampire_total_tier_one_traits() * 15000) + (vampire_total_tier_two_traits() * 30000) + (vampire_total_tier_three_traits() * 60000) ) )"
         ]
       },
       {

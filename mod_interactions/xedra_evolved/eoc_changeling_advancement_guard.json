@@ -1,0 +1,10 @@
+[
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_XE_CHANGELING_ADVANCEMENT_GAME_LOAD_NEGATIVE_GUARD",
+    "eoc_type": "EVENT",
+    "required_event": "game_load",
+    "condition": { "math": [ "u_changeling_advancement_dreams_counter <= -1" ] },
+    "effect": [ { "math": [ "u_changeling_advancement_dreams_counter = 0" ] } ]
+  }
+]
